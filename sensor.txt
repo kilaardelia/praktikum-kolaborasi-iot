@@ -1,0 +1,1 @@
+Sensor suhu DHT22 terhubung ke pin D4
